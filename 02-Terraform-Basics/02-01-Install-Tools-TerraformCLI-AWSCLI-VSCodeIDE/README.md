@@ -1,4 +1,4 @@
-# Terraform & AWS CLI1 Installation
+# Terraform & AWS CLI Installation
 
 ## Step-01: Introduction
 - Install Terraform CLI
